@@ -1,0 +1,8 @@
+// Recipe benchmark harness (fleet, MIT): server-side, measures recipe lookup / shift-craft / furnace ticking / reload and
+// writes run/recipebench-<mode>.json. Not part of the pack.
+plugins { id 'net.neoforged.moddev' version '2.0.141' }
+version = '1.0.0'
+base { archivesName = 'recipebench' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+neoForge { version = '26.1.2.114'; mods { recipebench { sourceSet sourceSets.main } } }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

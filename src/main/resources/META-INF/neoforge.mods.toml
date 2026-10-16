@@ -1,0 +1,6 @@
+license = "MIT"
+[[mods]]
+modId = "recipebench"
+version = "1.0.0"
+displayName = "Recipe Bench (fleet test harness)"
+description = '''Benchmark harness, not part of the pack.'''
